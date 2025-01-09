@@ -1,3 +1,7 @@
 Welcome to the ucm-cs4700.github.io wiki!
 
-* [1-Introduction.pdf](https://github.com/user-attachments/files/18257907/1-Introduction.pdf)
+[1-Introduction.pptx](https://github.com/user-attachments/files/18366649/1-Introduction.pptx)
+2-Agents
+[3-Uninformed-Search.pptx](https://github.com/user-attachments/files/18366651/3-Uninformed-Search.pptx)
+[4-Informed-Search.pptx](https://github.com/user-attachments/files/18366652/4-Informed-Search.pptx)
+[5-Local-Search.pptx](https://github.com/user-attachments/files/18366656/5-Local-Search.pptx)
