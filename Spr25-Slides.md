@@ -7,3 +7,4 @@ Welcome to the ucm-cs4700.github.io wiki!
 * [5-Local-Search.pptx](https://github.com/user-attachments/files/18366656/5-Local-Search.pptx)
 * [6-Games-1.pdf](https://github.com/user-attachments/files/18582237/6-Games-1.pdf)
 * [6-Games-2.pdf](https://github.com/user-attachments/files/18624089/6-Games-2.pdf)
+* [7-CSP-1.pptx](https://github.com/user-attachments/files/18679482/7-CSP-1.pptx)
