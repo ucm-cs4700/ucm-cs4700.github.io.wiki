@@ -8,5 +8,5 @@ Welcome to the ucm-cs4700.github.io wiki!
 * [6-Games-1.pdf](https://github.com/user-attachments/files/18582237/6-Games-1.pdf)
 * [6-Games-2.pdf](https://github.com/user-attachments/files/18624089/6-Games-2.pdf)
 * [7-CSP-1.pptx](https://github.com/user-attachments/files/18679482/7-CSP-1.pptx)
-* [7-CSP-2.pptx](https://github.com/user-attachments/files/18728398/7-CSP-2.pptx)
-
+* [8-CSP-2.pptx](https://github.com/user-attachments/files/18728398/7-CSP-2.pptx)
+* [9-Probability.pdf](https://github.com/user-attachments/files/18813208/9-Probability.pdf)
